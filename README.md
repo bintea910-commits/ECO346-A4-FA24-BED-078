@@ -60,9 +60,9 @@ The weighted foreign-remittance shares by province were:
 
 My classification gives all zero-remittance districts a separate class, making it easier to identify areas where no surveyed household reported foreign remittances. The remaining districts are divided into four quantile classes, giving a more balanced distribution across positive values. Fisher–Jenks focuses on natural breaks in the data but places many districts in the lower classes and only a few in the highest classes. My classification is therefore easier to interpret for comparing zero and positive remittance shares.
 
-### Q3.3 — What the Province Map Hides Compared with the District Map
+## Q3.3 — What the Province Map Hides Compared with the District Map
 
-The province map hides important differences between districts within the same province. A provincial average can make areas with very different remittance shares look similar. For example, districts in Khyber Pakhtunkhwa may have different remittance shares, but the province map gives them one average value. Therefore, the district map provides more detailed information about local variation.
+The province map hides important differences between districts within the same province. For example, Hangu has a foreign-remittance share of 37.68%, while the overall share for Khyber Pakhtunkhwa is 12.7%. The provincial average therefore hides Hangu's much higher district-level share. The district map provides more detailed information about local variation.
 
 ### Q4.2 — Does Zero Remittance Share Mean No Household Receives Foreign Remittances?
 
