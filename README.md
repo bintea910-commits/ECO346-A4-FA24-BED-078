@@ -1,3 +1,61 @@
+## Q1 — District Shares and the Join
+
+The district-level analysis covers all 126 PSLM districts. After joining the calculated remittance shares to the district map using `dist_code`, 126 map units received a value. Seven districts had fewer than 50 households, while 43 districts had an exactly zero foreign-remittance share.
+
+## Q2.1 — Five-Class Quantile Breaks
+
+The five-class quantile method produced the following break values:
+
+- Minimum: 0.000000
+- 20th percentile: 0.000000
+- 40th percentile: 0.771188
+- 60th percentile: 3.619116
+- 80th percentile: 9.569704
+- Maximum: 37.683269
+
+The method produced only four distinct classes instead of five because both the minimum and the 20th percentile were zero. Since 43 districts have zero remittance shares, the repeated break value prevents five separate quantile classes.
+
+## Q2.2 — Classification Break Values
+
+**My Classification**
+
+Zero-share districts were placed in a separate class. The remaining positive shares were divided into four quantile classes.
+
+Positive-share break values:
+
+- 0.518154
+- 1.983015
+- 5.259310
+- 11.798010
+- 37.683269
+
+**Fisher–Jenks Classification**
+
+The five Fisher–Jenks break values were:
+
+- 2.746363
+- 8.390238
+- 15.844301
+- 25.891842
+- 37.683269
+
+## Q3.1 — Provincial Foreign Remittance Shares
+
+The weighted foreign-remittance shares by province were:
+
+- Khyber Pakhtunkhwa: 12.7%
+- Punjab (including Islamabad): 5.6%
+- Sindh: 0.3%
+- Balochistan: 0.4%
+
+## Q4.1 — Focus District: Karachi Malir
+
+- District: Karachi Malir
+- District code: 309
+- Number of households: 153
+- Foreign-remittance share: 0.0%
+- Fisher–Jenks class: 1 (lowest)
+
 ### Q2.3 — Defending My Classification Against Fisher–Jenks
 
 My classification gives all zero-remittance districts a separate class, making it easier to identify areas where no surveyed household reported foreign remittances. The remaining districts are divided into four quantile classes, giving a more balanced distribution across positive values. Fisher–Jenks focuses on natural breaks in the data but places many districts in the lower classes and only a few in the highest classes. My classification is therefore easier to interpret for comparing zero and positive remittance shares.
